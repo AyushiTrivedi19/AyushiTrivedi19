@@ -12,6 +12,7 @@ AI applications.
 ## 🚀 Featured Projects
 - 🤖 [Corporate Event Planning — Multi-Agent AI System](https://github.com/AyushiTrivedi19/corporate-event-planning-multiagent-ai) — LangGraph orchestration with parallel agents, LLM-as-judge evaluation, and guardrails
 - 🗄️ [Agentic Text-to-SQL RAG Pipeline](https://github.com/AyushiTrivedi19/sql-rag-project) — Natural language to SQL with self-correction loop
+- 🏗️ [IDAMP — Retail Sales Intelligence Pipeline](https://github.com/AyushiTrivedi19/IDAMP-Retail-Intelligence) — Autonomous Bronze→Silver→Gold medallion pipeline: plain-English question → DuckDB SQL → interactive Plotly report
 
 ## 📜 Certifications
 AWS Cloud Practitioner | AWS Developer Associate | ML Foundation | Data Engineering Foundation
